@@ -527,7 +527,9 @@ unsigned int verify_acknowlede(transfer *tr)
     tr->halfack = tr->curack;
     tr->firstack = tr->curack;
     ++show;
-    if (tr->firstack <= tr->startresume) {
+    /* 64bit acks start with the high half, a wrapped 32bit ack is larger */
+    if ((tr->firstack <= tr->startresume) &&
+        (tr->firstack <= (tr->xpack->st_size >> 32))) {
       if (tr->xpack->st_size > 0xFFFFFFFFLL) {
          tr->mirc_dcc64 = 1;
          tr->curack = tr->firstack << 32;
