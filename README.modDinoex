@@ -3,6 +3,9 @@ Updated version on: https://iroffer.net/
 With Version 3.35:
 ------------------
 
+bugfix: XDCC SEND (contributed by MarcoKe)
+  Resume past 4 GiB with 32-bit acks.
+
 423) upnp_interface
   Set the interfaces name or local IP to search for UPNP routers.
   Only needed if the autodetecton does not work.

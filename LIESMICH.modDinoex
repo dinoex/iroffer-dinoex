@@ -3,6 +3,9 @@ Aktuelle Version auf: https://iroffer.net/
 Ab Version 3.35:
 ----------------
 
+bugfix: XDCC SEND (contributed by MarcoKe)
+  Resume Dateien größer als 4 GiB mit 32-bit Acks.
+
 423) upnp_interface 
   Setze den Namen oder die lokale IP des Interfaces zum UPNP Router.
   Nur setzen, wenn die automatiche Erkennung nicht funktioniert.
